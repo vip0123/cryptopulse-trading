@@ -1,0 +1,28 @@
+# Runtime data
+.env
+active_bot.json
+evolution_log.json
+live_signals.json
+live_trades.json
+open_positions.json
+alerted_signals.json
+promotion_announcement.json
+
+# Data files
+data/
+*.csv
+
+# Results & versions
+results/
+versions/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
